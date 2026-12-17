@@ -1,0 +1,56 @@
+# Secrets - NEVER push this to the repo
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Locally generated vector store (rebuilt with ingest_kb.py)
+chroma_db/
+
+# Published triage reports (real alert data — never commit)
+reports/*
+!reports/.gitkeep
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Leftover from a git repo repair (safe to delete from File Explorer)
+.git-broken/
+
+# Test/lint caches
+.pytest_cache/
+.ruff_cache/
+
+incidents.db*
+
+# CyberSentinel AI local files
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.bak
+*.db
+*.db-*
+*.sqlite3
+chroma_db/
+evaluation_results/
+reports/
+.streamlit/secrets.toml
+
