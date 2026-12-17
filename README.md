@@ -204,3 +204,8 @@ The original README and license notices are preserved.
 ## License
 
 MIT - see the LICENSE file.
+
+## Live Application
+
+[Launch CyberSentinel AI](https://cybersentinel-ai-aditya.streamlit.app)
+
