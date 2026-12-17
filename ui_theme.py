@@ -3,6 +3,9 @@ import streamlit as st
 
 
 def apply_theme():
+    from cloud_runtime import prepare_cloud
+    prepare_cloud()
+
 
     st.markdown("""
     <style>

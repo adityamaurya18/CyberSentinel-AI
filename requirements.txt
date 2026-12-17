@@ -10,3 +10,26 @@ fastapi>=0.115.0
 uvicorn[standard]>=0.32.0
 
 langchain-google-genai
+
+
+# CyberSentinel AI cloud dependencies
+streamlit==1.68.0
+fastapi==0.168.1
+uvicorn==0.58.0
+langchain==1.7.0
+langchain-core==1.9.5
+langchain-google-genai==4.6.0
+langchain-chroma==1.2.0
+langchain-ollama==1.2.0
+langchain-text-splitters==1.2.0
+langgraph==1.3.4
+chromadb==1.5.9
+scikit-learn==1.10.0
+pandas==3.1.2
+numpy==2.5.5
+requests==2.34.2
+httpx==0.29.0
+python-dotenv==1.2.4
+pydantic==2.14.4
+python-multipart==0.0.34
+altair==6.4.0
